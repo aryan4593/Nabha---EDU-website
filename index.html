@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Learning Platform for Rural School Students in Nabha</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-section">
+                    <div class="logo">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>Digital Learning Platform</span>
+                    </div>
+                    <div class="initiative-tagline">
+                        <small>Government of India Initiative</small>
+                    </div>
+                </div>
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="#home" class="active">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#resources">Resources</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle">
+                                <i class="fas fa-globe"></i> Language
+                                <i class="fas fa-chevron-down"></i>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a href="#">English</a></li>
+                                <li><a href="#">हिंदी</a></li>
+                                <li><a href="#">ਪੰਜਾਬੀ</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </nav>
+                <div class="auth-buttons">
+                    <a href="student-login.html" class="btn btn-outline">Student Login</a>
+                    <a href="teacher-login.html" class="btn btn-primary">Teacher Login</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <h1>Empowering Rural Students with Digital Learning in Nabha</h1>
+                <p class="hero-subtitle">Bridging the digital divide through accessible, offline-first education technology</p>
+                <div class="hero-buttons">
+                    <a href="student-login.html" class="btn btn-primary btn-large">Get Started</a>
+                    <a href="#features" class="btn btn-outline btn-large">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>About the Project</h2>
+                <p>Transforming education in rural areas through innovative digital solutions</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="card-icon">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <h3>Rural Focus</h3>
+                    <p>Specifically designed for rural schools in Nabha district, addressing unique challenges of remote education.</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Community Driven</h3>
+                    <p>Built with input from local teachers, students, and community leaders to ensure relevance and usability.</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Measurable Impact</h3>
+                    <p>Track progress and learning outcomes with comprehensive analytics and reporting tools.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Key Features</h2>
+                <p>Designed for accessibility and effectiveness in rural settings</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                        <span class="offline-badge">Offline</span>
+                    </div>
+                    <h3>Works Offline</h3>
+                    <p>Access lessons and content without internet connection, perfect for areas with limited connectivity.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-book"></i>
+                        <span class="language-badge">Multi</span>
+                    </div>
+                    <h3>Local Language Lessons</h3>
+                    <p>Content available in English, Hindi, and Punjabi to ensure comprehension and cultural relevance.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-laptop"></i>
+                    </div>
+                    <h3>Digital Literacy for All</h3>
+                    <p>Comprehensive digital skills training for both students and teachers to bridge the technology gap.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3>Teacher Dashboard</h3>
+                    <p>Advanced analytics and tools for teachers to monitor student progress and customize learning paths.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Stories -->
+    <section class="success-stories">
+        <div class="container">
+            <div class="section-header">
+                <h2>Success Stories</h2>
+                <p>Real impact from our rural education initiative</p>
+            </div>
+            <div class="stories-grid">
+                <div class="story-card">
+                    <div class="story-image">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <div class="story-content">
+                        <h4>Priya Sharma</h4>
+                        <p class="story-role">Student, Class 8</p>
+                        <p class="story-text">"The offline lessons helped me continue studying even when our village had no internet. I can now access quality education anytime!"</p>
+                    </div>
+                </div>
+                <div class="story-card">
+                    <div class="story-image">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <div class="story-content">
+                        <h4>Rajesh Kumar</h4>
+                        <p class="story-role">Teacher, Nabha Primary School</p>
+                        <p class="story-text">"The teacher dashboard helps me track each student's progress. I can now provide personalized attention to every child."</p>
+                    </div>
+                </div>
+                <div class="story-card">
+                    <div class="story-image">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <div class="story-content">
+                        <h4>Aman Singh</h4>
+                        <p class="story-role">Student, Class 10</p>
+                        <p class="story-text">"Learning in Punjabi made everything so much easier to understand. I feel more confident in my studies now."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Announcements -->
+    <section class="announcements">
+        <div class="container">
+            <div class="section-header">
+                <h2>Announcements</h2>
+                <p>Latest updates and important information</p>
+            </div>
+            <div class="announcements-board">
+                <div class="announcement-item">
+                    <div class="announcement-date">
+                        <span class="day">15</span>
+                        <span class="month">Dec</span>
+                    </div>
+                    <div class="announcement-content">
+                        <h4>New Offline Content Available</h4>
+                        <p>Mathematics and Science modules for classes 6-10 are now available for offline download.</p>
+                    </div>
+                </div>
+                <div class="announcement-item">
+                    <div class="announcement-date">
+                        <span class="day">10</span>
+                        <span class="month">Dec</span>
+                    </div>
+                    <div class="announcement-content">
+                        <h4>Teacher Training Workshop</h4>
+                        <p>Digital literacy workshop for teachers scheduled for December 20th at Nabha District Office.</p>
+                    </div>
+                </div>
+                <div class="announcement-item">
+                    <div class="announcement-date">
+                        <span class="day">05</span>
+                        <span class="month">Dec</span>
+                    </div>
+                    <div class="announcement-content">
+                        <h4>Punjabi Language Support</h4>
+                        <p>All primary level content is now available in Punjabi language for better comprehension.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About Us</h4>
+                    <ul>
+                        <li><a href="#">Our Mission</a></li>
+                        <li><a href="#">Team</a></li>
+                        <li><a href="#">Partners</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Learning Materials</a></li>
+                        <li><a href="#">Teacher Guides</a></li>
+                        <li><a href="#">Technical Support</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Government</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Government Guidelines</a></li>
+                        <li><a href="#">Accessibility</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="#">Support</a></li>
+                        <li><a href="#">Feedback</a></li>
+                        <li><a href="#">Report Issue</a></li>
+                        <li><a href="#">District Office</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Digital Learning Platform for Rural School Students in Nabha. Government of India Initiative.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard - Digital Learning Platform</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="dashboard-body">
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-section">
+                    <div class="logo">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>Digital Learning Platform</span>
+                    </div>
+                </div>
+                <div class="user-info">
+                    <span class="welcome-text">Welcome, Priya!</span>
+                    <div class="user-avatar">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <a href="#" class="logout-btn">Logout</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Dashboard Content -->
+    <main class="dashboard-main">
+        <div class="container">
+            <!-- Dashboard Header -->
+            <div class="dashboard-header">
+                <h1>My Learning Dashboard</h1>
+                <div class="dashboard-stats">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3>12</h3>
+                            <p>Subjects</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3>8</h3>
+                            <p>Achievements</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3>45</h3>
+                            <p>Hours Studied</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Dashboard Grid -->
+            <div class="dashboard-grid">
+                <!-- Subjects Section -->
+                <div class="dashboard-section">
+                    <div class="section-header">
+                        <h2>My Subjects</h2>
+                        <a href="#" class="view-all">View All</a>
+                    </div>
+                    <div class="subjects-grid">
+                        <div class="subject-card">
+                            <div class="subject-icon">
+                                <i class="fas fa-calculator"></i>
+                            </div>
+                            <h3>Mathematics</h3>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 75%"></div>
+                            </div>
+                            <p class="progress-text">75% Complete</p>
+                            <a href="#" class="btn btn-primary btn-small">Continue</a>
+                        </div>
+                        <div class="subject-card">
+                            <div class="subject-icon">
+                                <i class="fas fa-flask"></i>
+                            </div>
+                            <h3>Science</h3>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 60%"></div>
+                            </div>
+                            <p class="progress-text">60% Complete</p>
+                            <a href="#" class="btn btn-primary btn-small">Continue</a>
+                        </div>
+                        <div class="subject-card">
+                            <div class="subject-icon">
+                                <i class="fas fa-language"></i>
+                            </div>
+                            <h3>English</h3>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 85%"></div>
+                            </div>
+                            <p class="progress-text">85% Complete</p>
+                            <a href="#" class="btn btn-primary btn-small">Continue</a>
+                        </div>
+                        <div class="subject-card">
+                            <div class="subject-icon">
+                                <i class="fas fa-book-open"></i>
+                            </div>
+                            <h3>Hindi</h3>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 90%"></div>
+                            </div>
+                            <p class="progress-text">90% Complete</p>
+                            <a href="#" class="btn btn-primary btn-small">Continue</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Assignments Section -->
+                <div class="dashboard-section">
+                    <div class="section-header">
+                        <h2>Recent Assignments</h2>
+                        <a href="#" class="view-all">View All</a>
+                    </div>
+                    <div class="assignments-list">
+                        <div class="assignment-item">
+                            <div class="assignment-icon">
+                                <i class="fas fa-file-alt"></i>
+                            </div>
+                            <div class="assignment-content">
+                                <h4>Math Problem Set #5</h4>
+                                <p class="assignment-subject">Mathematics</p>
+                                <p class="assignment-due">Due: Dec 20, 2024</p>
+                            </div>
+                            <div class="assignment-status">
+                                <span class="status-badge pending">Pending</span>
+                            </div>
+                        </div>
+                        <div class="assignment-item">
+                            <div class="assignment-icon">
+                                <i class="fas fa-file-alt"></i>
+                            </div>
+                            <div class="assignment-content">
+                                <h4>Science Experiment Report</h4>
+                                <p class="assignment-subject">Science</p>
+                                <p class="assignment-due">Due: Dec 18, 2024</p>
+                            </div>
+                            <div class="assignment-status">
+                                <span class="status-badge completed">Completed</span>
+                            </div>
+                        </div>
+                        <div class="assignment-item">
+                            <div class="assignment-icon">
+                                <i class="fas fa-file-alt"></i>
+                            </div>
+                            <div class="assignment-content">
+                                <h4>English Essay Writing</h4>
+                                <p class="assignment-subject">English</p>
+                                <p class="assignment-due">Due: Dec 22, 2024</p>
+                            </div>
+                            <div class="assignment-status">
+                                <span class="status-badge pending">Pending</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Achievements Section -->
+                <div class="dashboard-section">
+                    <div class="section-header">
+                        <h2>Achievements</h2>
+                        <a href="#" class="view-all">View All</a>
+                    </div>
+                    <div class="achievements-grid">
+                        <div class="achievement-badge earned">
+                            <div class="badge-icon">
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <h4>Math Master</h4>
+                            <p>Completed 10 math lessons</p>
+                        </div>
+                        <div class="achievement-badge earned">
+                            <div class="badge-icon">
+                                <i class="fas fa-book"></i>
+                            </div>
+                            <h4>Bookworm</h4>
+                            <p>Read 5 English stories</p>
+                        </div>
+                        <div class="achievement-badge earned">
+                            <div class="badge-icon">
+                                <i class="fas fa-flask"></i>
+                            </div>
+                            <h4>Science Explorer</h4>
+                            <p>Completed 3 science experiments</p>
+                        </div>
+                        <div class="achievement-badge locked">
+                            <div class="badge-icon">
+                                <i class="fas fa-trophy"></i>
+                            </div>
+                            <h4>Perfect Score</h4>
+                            <p>Get 100% on any quiz</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Actions -->
+                <div class="dashboard-section">
+                    <div class="section-header">
+                        <h2>Quick Actions</h2>
+                    </div>
+                    <div class="quick-actions">
+                        <a href="#" class="action-card">
+                            <div class="action-icon">
+                                <i class="fas fa-download"></i>
+                            </div>
+                            <h4>Download Offline Content</h4>
+                            <p>Get lessons for offline study</p>
+                        </a>
+                        <a href="#" class="action-card">
+                            <div class="action-icon">
+                                <i class="fas fa-question-circle"></i>
+                            </div>
+                            <h4>Ask Questions</h4>
+                            <p>Get help from teachers</p>
+                        </a>
+                        <a href="#" class="action-card">
+                            <div class="action-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <h4>View Progress</h4>
+                            <p>See detailed analytics</p>
+                        </a>
+                        <a href="#" class="action-card">
+                            <div class="action-icon">
+                                <i class="fas fa-cog"></i>
+                            </div>
+                            <h4>Settings</h4>
+                            <p>Manage your account</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teacher Dashboard - Digital Learning Platform</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="dashboard-body teacher-dashboard">
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-section">
+                    <div class="logo">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>Digital Learning Platform</span>
+                    </div>
+                </div>
+                <div class="user-info">
+                    <span class="welcome-text">Welcome, Rajesh Sir!</span>
+                    <div class="user-avatar">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <a href="#" class="logout-btn">Logout</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Dashboard Content -->
+    <main class="dashboard-main">
+        <div class="container">
+            <!-- Dashboard Header -->
+            <div class="dashboard-header">
+                <h1>Teacher Dashboard</h1>
+                <div class="dashboard-stats">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3>45</h3>
+                            <p>Students</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3>8</h3>
+                            <p>Subjects</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3>92%</h3>
+                            <p>Avg. Performance</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-calendar-check"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3>88%</h3>
+                            <p>Attendance</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Dashboard Grid -->
+            <div class="dashboard-grid teacher-grid">
+                <!-- Analytics Charts -->
+                <div class="dashboard-section analytics-section">
+                    <div class="section-header">
+                        <h2>Student Performance Analytics</h2>
+                        <div class="chart-controls">
+                            <select class="chart-period">
+                                <option value="week">This Week</option>
+                                <option value="month" selected>This Month</option>
+                                <option value="quarter">This Quarter</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="charts-grid">
+                        <div class="chart-container">
+                            <canvas id="performanceChart"></canvas>
+                        </div>
+                        <div class="chart-container">
+                            <canvas id="attendanceChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Class Overview -->
+                <div class="dashboard-section">
+                    <div class="section-header">
+                        <h2>Class Overview</h2>
+                        <a href="#" class="view-all">Manage Classes</a>
+                    </div>
+                    <div class="class-list">
+                        <div class="class-item">
+                            <div class="class-info">
+                                <h4>Class 8A - Mathematics</h4>
+                                <p>25 students • Morning Session</p>
+                            </div>
+                            <div class="class-stats">
+                                <div class="mini-stat">
+                                    <span class="stat-value">85%</span>
+                                    <span class="stat-label">Avg. Score</span>
+                                </div>
+                                <div class="mini-stat">
+                                    <span class="stat-value">22</span>
+                                    <span class="stat-label">Present</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="class-item">
+                            <div class="class-info">
+                                <h4>Class 8B - Science</h4>
+                                <p>20 students • Afternoon Session</p>
+                            </div>
+                            <div class="class-stats">
+                                <div class="mini-stat">
+                                    <span class="stat-value">78%</span>
+                                    <span class="stat-label">Avg. Score</span>
+                                </div>
+                                <div class="mini-stat">
+                                    <span class="stat-value">18</span>
+                                    <span class="stat-label">Present</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Student Performance -->
+                <div class="dashboard-section">
+                    <div class="section-header">
+                        <h2>Top Performing Students</h2>
+                        <a href="#" class="view-all">View All</a>
+                    </div>
+                    <div class="students-list">
+                        <div class="student-item">
+                            <div class="student-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="student-info">
+                                <h4>Priya Sharma</h4>
+                                <p>Class 8A</p>
+                            </div>
+                            <div class="student-score">
+                                <span class="score">95%</span>
+                                <div class="score-trend up">
+                                    <i class="fas fa-arrow-up"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="student-item">
+                            <div class="student-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="student-info">
+                                <h4>Aman Singh</h4>
+                                <p>Class 8A</p>
+                            </div>
+                            <div class="student-score">
+                                <span class="score">92%</span>
+                                <div class="score-trend up">
+                                    <i class="fas fa-arrow-up"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="student-item">
+                            <div class="student-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="student-info">
+                                <h4>Kavya Patel</h4>
+                                <p>Class 8B</p>
+                            </div>
+                            <div class="student-score">
+                                <span class="score">89%</span>
+                                <div class="score-trend stable">
+                                    <i class="fas fa-minus"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Lesson Management -->
+                <div class="dashboard-section">
+                    <div class="section-header">
+                        <h2>Lesson Management</h2>
+                        <a href="#" class="btn btn-primary btn-small">Upload New</a>
+                    </div>
+                    <div class="lessons-list">
+                        <div class="lesson-item">
+                            <div class="lesson-icon">
+                                <i class="fas fa-file-alt"></i>
+                            </div>
+                            <div class="lesson-content">
+                                <h4>Algebra Basics</h4>
+                                <p>Mathematics • Class 8A</p>
+                                <p class="lesson-stats">25 views • 4.8/5 rating</p>
+                            </div>
+                            <div class="lesson-actions">
+                                <a href="#" class="action-btn">
+                                    <i class="fas fa-edit"></i>
+                                </a>
+                                <a href="#" class="action-btn">
+                                    <i class="fas fa-share"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="lesson-item">
+                            <div class="lesson-icon">
+                                <i class="fas fa-file-alt"></i>
+                            </div>
+                            <div class="lesson-content">
+                                <h4>Photosynthesis Process</h4>
+                                <p>Science • Class 8B</p>
+                                <p class="lesson-stats">18 views • 4.6/5 rating</p>
+                            </div>
+                            <div class="lesson-actions">
+                                <a href="#" class="action-btn">
+                                    <i class="fas fa-edit"></i>
+                                </a>
+                                <a href="#" class="action-btn">
+                                    <i class="fas fa-share"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Actions -->
+                <div class="dashboard-section">
+                    <div class="section-header">
+                        <h2>Quick Actions</h2>
+                    </div>
+                    <div class="quick-actions">
+                        <a href="#" class="action-card">
+                            <div class="action-icon">
+                                <i class="fas fa-plus"></i>
+                            </div>
+                            <h4>Create Assignment</h4>
+                            <p>Add new homework</p>
+                        </a>
+                        <a href="#" class="action-card">
+                            <div class="action-icon">
+                                <i class="fas fa-upload"></i>
+                            </div>
+                            <h4>Upload Content</h4>
+                            <p>Add lessons & materials</p>
+                        </a>
+                        <a href="#" class="action-card">
+                            <div class="action-icon">
+                                <i class="fas fa-calendar"></i>
+                            </div>
+                            <h4>Mark Attendance</h4>
+                            <p>Update student attendance</p>
+                        </a>
+                        <a href="#" class="action-card">
+                            <div class="action-icon">
+                                <i class="fas fa-comments"></i>
+                            </div>
+                            <h4>Student Messages</h4>
+                            <p>View & respond to queries</p>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Recent Activity -->
+                <div class="dashboard-section">
+                    <div class="section-header">
+                        <h2>Recent Activity</h2>
+                    </div>
+                    <div class="activity-feed">
+                        <div class="activity-item">
+                            <div class="activity-icon">
+                                <i class="fas fa-check-circle"></i>
+                            </div>
+                            <div class="activity-content">
+                                <p><strong>Priya Sharma</strong> completed Math Assignment #5</p>
+                                <span class="activity-time">2 hours ago</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon">
+                                <i class="fas fa-question-circle"></i>
+                            </div>
+                            <div class="activity-content">
+                                <p><strong>Aman Singh</strong> asked a question about Science</p>
+                                <span class="activity-time">4 hours ago</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon">
+                                <i class="fas fa-upload"></i>
+                            </div>
+                            <div class="activity-content">
+                                <p>You uploaded new lesson: "Photosynthesis Process"</p>
+                                <span class="activity-time">1 day ago</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize charts
+        document.addEventListener('DOMContentLoaded', function() {
+            // Performance Chart
+            const performanceCtx = document.getElementById('performanceChart').getContext('2d');
+            new Chart(performanceCtx, {
+                type: 'line',
+                data: {
+                    labels: ['Week 1', 'Week 2', 'Week 3', 'Week 4'],
+                    datasets: [{
+                        label: 'Average Score',
+                        data: [75, 82, 78, 85],
+                        borderColor: '#FF6B35',
+                        backgroundColor: 'rgba(255, 107, 53, 0.1)',
+                        tension: 0.4
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            display: false
+                        }
+                    },
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            max: 100
+                        }
+                    }
+                }
+            });
+
+            // Attendance Chart
+            const attendanceCtx = document.getElementById('attendanceChart').getContext('2d');
+            new Chart(attendanceCtx, {
+                type: 'doughnut',
+                data: {
+                    labels: ['Present', 'Absent'],
+                    datasets: [{
+                        data: [88, 12],
+                        backgroundColor: ['#28A745', '#DC3545']
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            position: 'bottom'
+                        }
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
